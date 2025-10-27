@@ -22,8 +22,12 @@ const LandingPage = () => {
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-50">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-blue-700 to-blue-900 text-white py-20 md:py-32 overflow-hidden">
-        <div className="absolute inset-0 opacity-20 bg-[url('/public/placeholder.svg')] bg-cover bg-center"></div>
+      <section className="relative py-20 md:py-32 min-h-[60vh] flex items-center justify-center text-white overflow-hidden">
+        <div
+          className="absolute inset-0 bg-[url('/public/placeholder.svg')] bg-cover bg-center"
+          aria-hidden="true"
+        ></div>
+        <div className="absolute inset-0 bg-blue-900 opacity-70" aria-hidden="true"></div> {/* Dark overlay for text readability */}
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h1 className="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
             Expert Plumber in Brussels
